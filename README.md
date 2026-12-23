@@ -1,97 +1,38 @@
-# Karthik Venkata Sai Reddy Kunduru
+# Karthik Kunduru
 
-Former Amazon SDE Intern | MS CS at Arizona State University | Backend, Cloud, AI Developer Tools
+**Software engineer working on the evaluation, reliability, and safety of LLM agents and MCP tooling.**
 
-I build backend systems and developer tools with a focus on reliable APIs, cloud infrastructure, automation, and practical AI workflows. Most recently, I worked as an SDE Intern at Amazon, where I built a production hosted MCP service for internal developer workflows with authorization, multi-region deployment, monitoring, alarms, and operational handoff documentation.
+MS Computer Science at Arizona State University (GPA 3.9), graduating May 2027. Incoming SDE at Amazon, Alexa and Devices, Sunnyvale, starting July 2027, the team I interned with in summer 2026. My CSE 598 Agentic AI capstone team won the course Best Poster Award.
 
-## Current Focus
+I build the measurement layer for agents: how you know whether a tool-using model actually worked, how you catch it failing, and how you keep MCP servers honest.
 
-- Backend engineering with Java, Python, FastAPI, Node.js, and REST APIs
-- Cloud and production systems with AWS, CDK/CloudFormation, Lambda, and CloudWatch
-- AI developer tools, MCP-style workflows, and workflow automation
-- Interview prep in Python data structures, algorithms, and system design
+## Flagship work
 
-## Amazon SDE Internship
+**[MCPProbe](https://github.com/kundurukarthiksai-creator/mcpprobe)** — Conformance and security test suite for MCP servers. Point it at any MCP server and get a graded report card. *(In active development, January 2027.)*
 
-Built a production hosted Model Context Protocol service for internal developer workflows. The service supported MCP-compatible clients, caller-aware authorization, three-region deployment, integration tests, CloudWatch monitoring, alarms, and team handoff documentation.
+**[agent-reliability-tool-use-eval-lab](https://github.com/kundurukarthiksai-creator/agent-reliability-tool-use-eval-lab)** — A lab for evaluating whether LLM agents use tools reliably: repeatable runs, failure classification, and honest pass-rate reporting instead of single-run scores.
 
-Public-safe keywords: Java 17, Smithy service contracts, AWS CDK, CloudFormation, Lambda, CloudWatch, authorization, observability, production operations.
+**[mcp-tool-safety-lab](https://github.com/kundurukarthiksai-creator/mcp-tool-safety-lab)** — A defensive gateway and testbed for MCP tool safety: what a malicious or confused tool can attempt, and how a gateway stops it.
 
-## Selected Portfolio Work
+**[github-portfolio-proof-auditor](https://github.com/kundurukarthiksai-creator/github-portfolio-proof-auditor)** — Audits a GitHub portfolio the way a skeptical reviewer would: every claim should point at proof.
 
-### Agent Reliability and Tool-Use Eval Lab
+## Current build plan
 
-Deterministic evaluation lab for tool-using AI agents. It runs 42 structured tasks across 9 local tools, asks a planner to choose tools, records traces, scores assertions, renders JSON/HTML reports, saves run history in SQLite, compares planners, and enforces a strict quality gate for regressions. The suite now includes profile README audit coverage, role-readiness auditing, launch-readiness auditing, artifact-consistency auditing, tool-safety auditing, OpenAPI export, public one-pager/case-study/interview/tool-safety walkthrough pages, failure catalogs, saved-run comparison/trend views, and CI verification without API keys.
+- **January 2027:** MCPProbe, a public results table across a dozen public MCP servers, and a PyPI release.
+- **February 2027:** A small statistics library for agent reliability (pass@k and pass^k with confidence intervals), with a reproduction study of public leaderboard rankings.
+- **March to April 2027:** Confused Deputy, an open adversarial dataset for tool-use attacks with state-verified outcomes and model baselines.
+- **After graduation:** EvalGate, a GitHub Action that gates pull requests on agent-eval regressions.
 
-Repo: [agent-reliability-tool-use-eval-lab](https://github.com/kundurukarthiksai-creator/agent-reliability-tool-use-eval-lab)
+## Background
 
-Demo: [Agent Reliability Eval Lab Demo](https://kundurukarthiksai-creator.github.io/agent-reliability-tool-use-eval-lab/)
+- B.Tech Computer Science, SRM Institute of Science and Technology, Chennai, CGPA 9.1/10 (2025).
+- Research and coursework focus: agentic AI, statistical learning theory, smart contracts.
+- Based in Tempe, Arizona; moving to Sunnyvale, California in 2027.
 
-Proof path: [no-key reviewer quick start](https://github.com/kundurukarthiksai-creator/agent-reliability-tool-use-eval-lab/blob/master/quick_start/README.md)
+## Elsewhere
 
-### GitHub Portfolio Proof Auditor
+- LinkedIn: [linkedin.com/in/karthikkunduru](https://www.linkedin.com/in/karthikkunduru)
+- Portfolio website: link goes live here as soon as the site is published.
+- Email: kkundur1@asu.edu
 
-Python CLI that audits public GitHub repos for recruiter-facing proof quality. It checks README proof signals, repo metadata, GitHub Actions status, homepage health, optional README link health, and conservative public-wording rules, then writes Markdown and JSON reports. Current proof includes config-driven repo lists, unit tests, GitHub Actions CI, and clean audit reports across my main public portfolio repos.
-
-Repo: [github-portfolio-proof-auditor](https://github.com/kundurukarthiksai-creator/github-portfolio-proof-auditor)
-
-### MCP Tool Safety Lab
-
-Public-safe MCP-style tool safety lab that demonstrates permission-gated mock tools, human approval boundaries, dry-run behavior, schemas, and audit logs. Current proof includes unit tests, GitHub Actions CI, and an evidence report showing allowed and blocked tool-call scenarios.
-
-Repo: [mcp-tool-safety-lab](https://github.com/kundurukarthiksai-creator/mcp-tool-safety-lab)
-
-### AI LinkedIn Post Generator
-
-Preview-first LinkedIn post automation built with Node.js, Express, Gemini/OpenAI, Cloudinary, and Composio tooling. The workflow separates generation, preview, confirmation, and publishing so posts are never published without explicit user confirmation.
-
-Repo: [AI-LinkedIn-Post-Generator](https://github.com/kundurukarthiksai-creator/AI-LinkedIn-Post-Generator)
-
-### OpportUnityHub Smart Opportunity Tracker
-
-FastAPI opportunity tracker with authenticated user workflows, local fallback storage, protected opportunity routes, Gmail/scraper integration paths, and internship/job/hackathon tracking views. The verified public path includes backend health, auth, protected-route, stats, and CI smoke checks; configured Gmail/Supabase flows still need deeper environment-backed verification.
-
-Repo: [OpportUnityHub-Smart-Opportunity-Tracker](https://github.com/kundurukarthiksai-creator/OpportUnityHub-Smart-Opportunity-Tracker)
-
-### Blockchain Supply Chain Provenance
-
-Academic Solidity/Hardhat smart-contract prototype for supply-chain provenance, using one contract to model stakeholder roles, product registration, custody transfer, lifecycle status, and regulator verification. Current proof includes locked dependencies, GitHub Actions compile/test CI, 8 Hardhat tests, and honest limits around missing frontend, IPFS, wallet flow, and public deployment.
-
-Repo: [cse540-smart-contract-project](https://github.com/kundurukarthiksai-creator/cse540-smart-contract-project)
-
-### GitHub Dev Card Generator
-
-FastAPI and Gemini-powered developer card generator that turns public GitHub profile data into shareable portfolio cards. The cleaned official repo now supports backend startup without a Gemini key, deterministic fallback analysis, generated-card ignore rules, and a GitHub Actions smoke test.
-
-Repo: [GitHub-Dev-Card-Generator](https://github.com/kundurukarthiksai-creator/GitHub-Dev-Card-Generator)
-
-## Projects Being Polished Next
-
-- AI Dev Assistant: technically strong but currently mostly upstream fork history; needs real contributions or careful open-source-contribution framing before promotion.
-- ASU Sol / HPC project: target project direction is AI systems or scalable data/ML work using ASU Research Computing resources.
-- Agent Reliability and Tool-Use Eval Lab: continue expanding realistic eval tasks, stale-proof checks, and public evidence quality while keeping the default CI path deterministic.
-
-## Tech Stack
-
-Languages: Java, Python, JavaScript, TypeScript, Solidity, SQL
-
-Backend: FastAPI, Node.js, Express, Spring Boot, REST APIs, JWT, OAuth
-
-Cloud and DevOps: AWS, CDK, CloudFormation, Lambda, CloudWatch, Docker, GitHub Actions
-
-AI and Tools: OpenAI APIs, Gemini, MCP, Composio, LangChain/LangGraph learning track
-
-Databases: PostgreSQL, Supabase, SQL Server, local persistence
-
-## What I Am Improving Next
-
-- Adding screenshots, smoke tests, and architecture notes to portfolio repos
-- Preparing for spring internship applications in SDE, backend, cloud, and AI developer tooling roles
-- Building a stronger project trail around agentic AI, developer tools, and production backend systems
-- Expanding the agent evaluation lab with richer role-fit, launch-readiness, and reliability evidence tasks
-- Practicing Python DSA consistently for Google-level interview readiness
-
-## Links
-
-- LinkedIn: https://www.linkedin.com/in/karthikkunduru
-- GitHub: https://github.com/kundurukarthiksai-creator
+*Every claim on this page points at a repo, a result, or a document. If it does not, it does not belong here.*
